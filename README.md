@@ -1,3 +1,6 @@
-<a href="https://www.gitanimals.org/">
-  <img src="https://render.gitanimals.org/lines/yunho09?pet-id=펫ID" width="100%" height="300" />
+<a href="https://www.gitanimals.org/en-US?utm_medium=image&utm_source=yunho09&utm_content=farm">
+<img
+  src="https://render.gitanimals.org/farms/yunho09"
+  width="100%"
+/>
 </a>
